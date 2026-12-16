@@ -4,10 +4,20 @@ version = "0.1.0"
 description = "Personalized beer recommendations using multi-aspect user ratings."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "catboost==1.2.8",
+    "ipykernel==7.4.0",
+    "matplotlib==3.10.3",
+    "numba==0.61.2",
+    "numpy==2.2.6",
+    "pandas==2.2.3",
+    "scipy==1.15.3",
+    "threadpoolctl==3.6.0",
+]
 
 [dependency-groups]
 dev = [
+    "nbclient==0.10.2",
     "pre-commit==4.7.0",
     "ruff==0.17.3",
 ]
