@@ -1,0 +1,68 @@
+{
+  "measured_at": "2026-12-27T10:02:35Z",
+  "protocol": "Same server process: personal 100 req/s for 30 s, immediately followed by personal 10 req/s for 60 s; 10 warmup requests before each; no filters, k=10; server and generator on one host. No clock or power measurements.",
+  "export": {
+    "export_s": 9.117512249853462,
+    "source": "same fixed HW3 CSV and CatBoost; no retraining or new users",
+    "manifest": {
+      "version": "hw4-1310864730-675a39f3",
+      "cutoff": 1310864730,
+      "catalog_cutoff": 1296100870,
+      "csv_sha256": "951e688265643b7265d62f0b522f45aae80b10cfdba4016972231a0adb9afe26",
+      "model_sha256": "675a39f3f4baa5d6e4fb9c8ad59808d198ff40c8b5956db9ada801617f4ba5ab",
+      "users": 33387,
+      "items": 54908,
+      "model": "CatBoost 300 / EASE 500 / recent 180d / popularity 0.1"
+    }
+  },
+  "load": [
+    {
+      "mode": "personal",
+      "offered_rps": 100.0,
+      "connections": 16,
+      "duration_s": 30.0,
+      "requests": 3000,
+      "elapsed_s": 29.99687554105185,
+      "completed_rps": 100.01041594796723,
+      "p50_ms": 5.540937418118119,
+      "p95_ms": 7.039881916716694,
+      "p99_ms": 9.760073695797457,
+      "scheduled_p95_ms": 7.510985084809362,
+      "failed": 0,
+      "http_5xx": 0,
+      "peak_rss_mb": 374.140625,
+      "server_cpu_s": 14.096907104000001,
+      "generator_cpu_s": 2.488449,
+      "python": "3.12.12",
+      "machine": "arm64",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "cpu_count": 12,
+      "ram_gb": 36.0,
+      "model_version": "hw4-1310864730-675a39f3"
+    },
+    {
+      "mode": "personal",
+      "offered_rps": 10.0,
+      "connections": 16,
+      "duration_s": 60.0,
+      "requests": 600,
+      "elapsed_s": 59.9175233328715,
+      "completed_rps": 10.01376503275516,
+      "p50_ms": 14.629103941842914,
+      "p95_ms": 18.739974882919338,
+      "p99_ms": 20.79523751977831,
+      "scheduled_p95_ms": 19.97613344574347,
+      "failed": 0,
+      "http_5xx": 0,
+      "peak_rss_mb": 374.15625,
+      "server_cpu_s": 6.803756160000001,
+      "generator_cpu_s": 1.547379,
+      "python": "3.12.12",
+      "machine": "arm64",
+      "platform": "macOS-26.7.3-arm64-arm-64bit",
+      "cpu_count": 12,
+      "ram_gb": 36.0,
+      "model_version": "hw4-1310864730-675a39f3"
+    }
+  ]
+}
